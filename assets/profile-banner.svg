@@ -23,8 +23,8 @@
   <circle cx="1020" cy="105" r="5" fill="#67E8F9"/>
   <circle cx="1110" cy="145" r="5" fill="#5EEAD4"/>
   <rect x="64" y="54" width="10" height="188" rx="5" fill="url(#accent)"/>
-  <text x="104" y="105" fill="#67E8F9" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="15" font-weight="700" letter-spacing="4">AI  /  DATA  /  QUANT</text>
+  <text x="104" y="105" fill="#67E8F9" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="15" font-weight="700" letter-spacing="4">AI  /  AUTOMATION  /  DATA</text>
   <text x="100" y="166" fill="#F8FAFC" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="48" font-weight="700" letter-spacing="-1.5">ISHAAN DESHPANDE</text>
   <text x="104" y="207" fill="#CBD5E1" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="20" font-weight="400">Building useful systems. Asking better questions.</text>
-  <text x="104" y="248" fill="#94A3B8" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="13" letter-spacing="2">PYTHON  ·  AUTOMATION  ·  FINANCIAL RESEARCH</text>
+  <text x="104" y="248" fill="#94A3B8" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="13" letter-spacing="2">PYTHON  ·  MATHEMATICAL REASONING  ·  ANALYTICAL THINKING</text>
 </svg>

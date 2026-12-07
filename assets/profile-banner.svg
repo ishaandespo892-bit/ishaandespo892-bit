@@ -1,0 +1,30 @@
+<svg width="1200" height="300" viewBox="0 0 1200 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="300" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0B1220"/>
+      <stop offset="0.55" stop-color="#101D32"/>
+      <stop offset="1" stop-color="#102B35"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#67E8F9"/>
+      <stop offset="1" stop-color="#5EEAD4"/>
+    </linearGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M36 0H0V36" stroke="#94A3B8" stroke-opacity=".10" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="300" rx="24" fill="url(#bg)"/>
+  <rect width="1200" height="300" rx="24" fill="url(#grid)"/>
+  <circle cx="1030" cy="70" r="150" fill="#14B8A6" fill-opacity=".10"/>
+  <circle cx="1090" cy="250" r="180" fill="#38BDF8" fill-opacity=".08"/>
+  <path d="M720 220C780 220 790 170 835 170C875 170 885 205 925 205C965 205 980 105 1020 105C1060 105 1070 145 1110 145C1145 145 1150 90 1200 90" stroke="url(#accent)" stroke-width="3" stroke-linecap="round" opacity=".8"/>
+  <path d="M720 238H1160" stroke="#64748B" stroke-opacity=".35" stroke-dasharray="5 8"/>
+  <circle cx="835" cy="170" r="5" fill="#67E8F9"/>
+  <circle cx="1020" cy="105" r="5" fill="#67E8F9"/>
+  <circle cx="1110" cy="145" r="5" fill="#5EEAD4"/>
+  <rect x="64" y="54" width="10" height="188" rx="5" fill="url(#accent)"/>
+  <text x="104" y="105" fill="#67E8F9" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="15" font-weight="700" letter-spacing="4">AI  /  DATA  /  QUANT</text>
+  <text x="100" y="166" fill="#F8FAFC" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="48" font-weight="700" letter-spacing="-1.5">ISHAAN DESHPANDE</text>
+  <text x="104" y="207" fill="#CBD5E1" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="20" font-weight="400">Building useful systems. Asking better questions.</text>
+  <text x="104" y="248" fill="#94A3B8" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="13" letter-spacing="2">PYTHON  ·  AUTOMATION  ·  FINANCIAL RESEARCH</text>
+</svg>

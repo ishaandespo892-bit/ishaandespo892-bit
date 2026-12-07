@@ -1,10 +1,10 @@
 <div align="center">
 
-<img src="./assets/profile-banner.svg" alt="Ishaan Deshpande — AI, Data and Quantitative Finance" width="100%" />
+<img src="./assets/profile-banner.svg" alt="Ishaan Deshpande — AI, automation and analytical problem-solving" width="100%" />
 
-### AI & Automation · Data Analytics · Quantitative Finance
+### AI & Automation · Data Analytics · Analytical Problem-Solving
 
-*I like turning messy inputs into useful systems — and occasionally asking markets why they do what they do.*
+*I like turning messy inputs into useful systems — and asking questions until the logic makes sense.*
 
 [![GitHub](https://img.shields.io/badge/GitHub-ishaandespo892--bit-111827?style=for-the-badge&logo=github)](https://github.com/ishaandespo892-bit)
 [![Substack](https://img.shields.io/badge/Substack-The%20Sharpe%20Illusion-FF6719?style=for-the-badge&logo=substack&logoColor=white)](https://substack.com/@thesharpeillusion)
@@ -17,20 +17,20 @@
 
 I'm **Ishaan Deshpande**, a Computer Science graduate from **VIT-AP University**, specialising in **Artificial Intelligence and Machine Learning**.
 
-My interests sit at the intersection of **AI-enabled automation, data analysis, software engineering, and quantitative finance**. I enjoy understanding a problem, working through the data or logic behind it, and building something that makes the result easier to use.
+My professional interests are centred on **AI-enabled automation, data analysis, and software development**. I enjoy understanding a problem, working through the data or logic behind it, and building tools that make the result easier to use.
 
-Currently focused on strengthening my Python and analytical engineering work, with a particular interest in how mathematical models describe — and sometimes fail to describe — financial markets.
+I place particular value on **mathematical reasoning and structured problem-solving**: breaking complex questions into smaller parts, identifying assumptions, understanding relationships, and checking whether a conclusion follows from the evidence.
 
 > **Working philosophy:** Make it useful, make it testable, and document the assumptions. A confident chart is not automatically a correct one.
 
-## 🧭 What I'm interested in
+## 🧭 Areas I'm building in
 
 | Area | What I explore |
 |---|---|
 | **AI & automation** | AI workflows, data pipelines, and reducing repetitive manual work |
-| **Quantitative finance** | Volatility, market risk, returns, derivatives, and systematic research |
 | **Data analytics** | Data preparation, analysis, visualisation, and decision-ready reporting |
-| **Software engineering** | Python tools, React/TypeScript applications, and maintainable project structure |
+| **Software development** | Python tools, React/TypeScript applications, and maintainable project structure |
+| **Analytical problem-solving** | Mathematical reasoning, logical decomposition, and evidence-based decisions |
 
 ## 💼 Experience
 
@@ -60,61 +60,33 @@ Studied market-analysis frameworks including Dow Theory, Elliott Wave Theory, an
 
 </div>
 
-**Quantitative methods explored:** logarithmic returns, rolling realised volatility, volatility ratios, beta, drawdowns, and risk-adjusted performance measures.
+## 🚀 Selected build
 
-## 🚀 Selected work
-
-### 01 — Cross-Asset Volatility & Risk Analysis
-
-A Python research project comparing SPY, GLD, and EWU using daily returns, 21-observation rolling annualised volatility, relative volatility ratios, rolling gold beta, drawdowns, and an illustrative Sharpe calculation.
-
-**Stack:** Python · NumPy · pandas · yfinance · Matplotlib
-
-[View the research repository →](https://github.com/ishaandespo892-bit/quant-system-ledger)
-
-### 02 — Quant System Ledger
-
-A research and project workspace documenting my progression through quantitative finance, market-risk analytics, and systematic research. The roadmap distinguishes completed implementation from planned work — because TODOs should not cosplay as features.
-
-[Explore the ledger →](https://github.com/ishaandespo892-bit/quant-system-ledger)
-
-### 03 — Personal Portfolio
+### Personal Portfolio — source repository
 
 A React and TypeScript portfolio application built with Vite, Tailwind CSS, and shadcn/ui. It brings together selected work, experience, skills, and ways to connect.
 
+**Stack:** React · TypeScript · Vite · Tailwind CSS
+
 [View the portfolio source →](https://github.com/ishaandespo892-bit/ishaan21-portfolio)
 
-## 🧪 What you'll find in my repositories
+## 🌐 Personal website
 
-- Research questions, methods, and assumptions — not just final screenshots.
-- Python scripts and analytical experiments.
-- Documentation that explains how to run or review a project.
-- A visible distinction between implemented features and future plans.
+<!-- Add your deployed Vercel website URL and preview badge in this section when ready. -->
 
-I prefer a small number of explainable projects over a badge collection with commitment issues.
 
-## ✍️ The Sharpe Illusion — my research notebook
 
-<div align="left">
+## 🧠 Beyond the keyboard
 
-[![Substack](https://img.shields.io/badge/Read%20on-Substack-FF6719?style=for-the-badge&logo=substack&logoColor=white)](https://substack.com/@thesharpeillusion)
+Outside my core technical interests, I enjoy studying **quantitative finance, market behaviour, probability, and mathematical models** as a personal learning hobby. I like working through the maths, testing ideas with small exercises, and keeping track of what I learn.
 
-</div>
+I'm documenting that learning journey through **[The Sharpe Illusion on Substack](https://substack.com/@thesharpeillusion)**. The aim is to add relevant data and context, explain the reasoning behind each learning, and periodically audit my progress — not pretend I've already figured everything out.
 
-I'm building **[The Sharpe Illusion](https://substack.com/@thesharpeillusion)** into a fast-growing research notebook around quantitative finance, markets, and the lessons that come from studying them.
+My personal learning workspace is here:
 
-The idea is simple: **learn something, find the relevant data, document the reasoning, and audit the progress.**
+[Quant System Ledger — learning notes and experiments →](https://github.com/ishaandespo892-bit/quant-system-ledger)
 
-What I'm working to bring into every post:
-
-- **Relevant data:** add numbers, charts, sources, and context wherever they strengthen the analysis.
-- **Learning in public:** document concepts, experiments, mistakes, and the reasoning behind each new understanding.
-- **Progress audits:** revisit earlier assumptions, track what has improved, and identify what still needs work.
-- **Research with receipts:** separate evidence from interpretation. Opinions are welcome; unsupported certainty is not.
-
-The publication is growing alongside the learning process. The goal isn't to sound like I have every answer — it's to build a transparent record of getting better at asking, testing, and answering better questions.
-
-*Think of it as a lab notebook, except the lab occasionally has a drawdown.*
+*Think of it as a study notebook, except the occasional lesson arrives with a drawdown.*
 
 ## 🤝 Let's connect
 
@@ -127,8 +99,8 @@ Open to thoughtful conversations, collaboration, and opportunities involving AI 
 
 <div align="center">
 
-*Markets evolve. Models need scrutiny. Risk needs measurement.*
+*Build thoughtfully. Reason clearly. Keep learning.*
 
-<sub>Thanks for stopping by. May your pipelines be reliable and your backtests be honest.</sub>
+<sub>Thanks for stopping by. May your pipelines be reliable and your assumptions be testable.</sub>
 
 </div>
